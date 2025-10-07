@@ -8,6 +8,9 @@ body {
   box-sizing: border-box;
 }
 .top-header {
+  display: flex;
+  justify-content: space-between;
+
   width: 100%;
   background-color: #323131;
   padding: 30px;
@@ -21,11 +24,16 @@ body {
   font-size: 20px;
 }
 
+.nav-bar {
+  margin: 0 10px;
+}
+
 .nav-bar:hover {
   color: white;
 }
 
 .main-container {
+  /* display: flex; */
   max-width: 700px;
   margin: auto;
 }
